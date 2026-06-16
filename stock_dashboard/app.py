@@ -759,7 +759,7 @@ else:
                     # CSV 1: Hist Price
                     csv_hist = hist_data.to_csv().encode('utf-8')
                     st.download_button(
-                        label="📥 Download Historical Prices (CSV)",
+                        label=" Download Historical Prices (CSV)",
                         data=csv_hist,
                         file_name=f"{ticker_input}_historical_prices.csv",
                         mime="text/csv",
